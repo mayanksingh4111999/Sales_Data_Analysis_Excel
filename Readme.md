@@ -25,7 +25,7 @@ _As a Business Analyst for a mid-sized company aiming to build an integrated Exc
 ## 📊 Dashboard
 The Excel dashboard provides insights through:
 
-- ✔ employees by Revenue Ranges  
+- ✔ Employees by Revenue Ranges  
 - 🌍 Revenue by Region and Product Category  
 - 📈 Average Units Sold by Employee  
 - 📅 Group transactions by Month and Quarter  
